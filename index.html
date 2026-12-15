@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MEMENTO — A personal digital archive for things worth remembering."
+    />
+    <title>MEMENTO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div id="app">
+      <div class="site-wrapper">
+        <header class="navbar">
+          <div class="nav-inner">
+            <a href="#home" class="logo"> momento<span>.</span> </a>
+
+            <nav class="nav-links">
+              <a href="#home">Home</a>
+              <a href="#archive">Archive</a>
+              <a href="#featured">Featured</a>
+            </nav>
+
+            <a href="#archive" class="nav-action">
+              Explore Archive<span>↗</span>
+            </a>
+          </div>
+        </header>
+
+        <main>
+          <section class="hero" id="home">
+            <div class="hero-content">
+              <div class="hero-text">
+                <span class="eyebrow"> YOUR PERSONAL SPACE · EST. 2026 </span>
+
+                <h1>
+                  Collect moments.<br />
+                  <em>keep them forever.</em>
+                </h1>
+
+                <p>
+                  A little corner of the internet to keep the moments, thoughts
+                  and little things that make life yours.
+                </p>
+
+                <a href="#archive" class="hero-link">
+                  Explore your Archive<span>↗</span>
+                </a>
+              </div>
+
+              <div class="hero-image">
+                <img
+                  src="assets/images/nostalgic-tv.jpeg"
+                  alt="A nostalgic moment captured in warm sunlight"
+                />
+              </div>
+            </div>
+          </section>
+
+          <section class="recent-section" id="recent">
+            <div class="memory-grid">
+              <article class="memory-card">
+                <div class="memory-image">
+                  <img
+                    src="assets/images/memory-01.jpeg"
+                    alt="A nostalgic everyday moment"
+                  />
+                </div>
+                <div class="memory-info">
+                  <span>PERSONAL · 01</span>
+                  <h3>The little things</h3>
+                  <p>December 2026</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <div class="memory-image">
+                  <img
+                    src="assets/images/memory-02.jpeg"
+                    alt="A nostalgic moment with friends"
+                  />
+                </div>
+                <div class="memory-info">
+                  <span>PERSONAL · 02</span>
+                  <h3>Days like these</h3>
+                  <p>November 2026</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <div class="memory-image">
+                  <img
+                    src="assets/images/memory-03.jpeg"
+                    alt="A quiet nostalgic scene"
+                  />
+                </div>
+                <div class="memory-info">
+                  <span>PERSONAL · 03</span>
+                  <h3>Somewhere in time</h3>
+                  <p>October 2026</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section id="archive" class="archive-section">
+            <div class="archive-header">
+              <div>
+                <span class="section-label"></span>
+                <h2>Your <em>memories.</em></h2>
+                <p>A collection of moments worth keeping</p>
+              </div>
+
+              <button class="add-memory-btn" id="add-memory-btn">
+                + Add a memory
+              </button>
+            </div>
+            <div class="memory-grid" id="memory-grid"></div>
+          </section>
+
+          <section class="featured-section" id="featured">
+            <div class="featured-heading">
+              <span class="eyebrow">A MEMORY TO REVISIT</span>
+              <h2>Remember <em>this?</em></h2>
+            </div>
+
+            <div class="featured-content">
+              <div class="featured-image">
+                <img
+                  src="assets/images/featured.jpeg"
+                  alt="A nostalgic moment worth remembering"
+                />
+              </div>
+              <div class="featured-text">
+                <span class="memory-data">
+                  FROM THE ARCHIVE · DECEMBER 2026
+                </span>
+                <h3>An afternoon<br /><em>worth keeping</em></h3>
+                <p>
+                  some moments don't seem special when they happen. But somehow,
+                  they stay with us forever.
+                </p>
+
+                <a href="#archive" class="featured-link">
+                  Revisit this memory↗
+                </a>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer">
+          <div class="footer-top">
+            <div class="footer-brand">
+              <a href="#home">memento.</a>
+              <p>A little place for everything worth remembering</p>
+            </div>
+            <div class="footer-navigation">
+              <span>EXPLORE</span>
+              <a href="#home">Home</a>
+              <a href="#archive">Archive</a>
+              <a href="#featured">Featured</a>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <span>© 2026 MEMENTO. MADE TO REMEMBER.</span>
+            <span>COLLECT MOMENTS, KEEP THEM FOREVER.</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
