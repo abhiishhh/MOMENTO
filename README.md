@@ -26,17 +26,6 @@ I didn't want it to look like another dashboard or a to-do app. I was going for 
 - LocalStorage
 - Google Fonts
 
-No frameworks. I wanted to see how far I could get with just the basics, and I learned a lot by breaking things and fixing them.
-
-## Running it locally
-
-```bash
-git clone https://github.com/abhiishhh/MOMENTO.git
-cd MOMENTO
-```
-
-Then open `index.html` in your browser. If you use VS Code, the Live Server extension works too.
-
 ## Project structure
 
 ```text
@@ -82,3 +71,5 @@ MIT. Check the `LICENSE` file.
   <br><br>
   <b>MOMENTO: because some moments deserve to stay.</b>
 </p>
+
+(sry for grammatical mistake)
